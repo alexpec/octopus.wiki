@@ -1,0 +1,3 @@
+#[10-13-2016] Creating Polymer Chains using Bead-Spring Model
+
+To simulate the reactions that occurs inside the rubber during the pyrolysis it's necessary to simulate an all atom model during the reaction. In order to save time it's easier to simulate an bead-spring model, equilibrate the system and then run the reaction simulation. In order to do that an software that deals with the box construction, molecules positioning, thermal equilibration and restructuring to all atoms mode will be done. 
